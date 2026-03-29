@@ -128,6 +128,7 @@
 - [Web3-GPT](https://github.com/Markeljan/Web3GPT) - Deploy smart contracts with ChatGPT.
 - [Opik](https://github.com/comet-ml/opik) - Open-source end-to-end LLM development platform.
 - [OpenAgents](https://github.com/xlang-ai/OpenAgents) - Open-source replicate of ChatGPT Plus products including code interpreter, plugins and web browsing.
+- [Locally Uncensored](https://github.com/PurpleDoubleD/locally-uncensored) - Local AI desktop app for uncensored chat, image generation, and video creation using Ollama and ComfyUI.
 
 ### Hosted
 
